@@ -1,0 +1,29 @@
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE / tooling
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# NuGet
+packages/
+**/project.assets.json
+**/*.nuget.g.props
+**/*.nuget.g.targets
+
+# Logs
+*.log
+
